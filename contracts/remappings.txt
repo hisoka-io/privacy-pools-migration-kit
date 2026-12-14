@@ -1,0 +1,10 @@
+forge-std/=../vendor/privacy-pools-core/node_modules/forge-std/src/
+poseidon/=../vendor/privacy-pools-core/node_modules/poseidon-solidity/
+lean-imt/=../vendor/lean-imt-sol/
+@oz/=../vendor/privacy-pools-core/packages/contracts/node_modules/@openzeppelin/contracts/
+@oz-upgradeable/=../vendor/privacy-pools-core/packages/contracts/node_modules/@openzeppelin/contracts-upgradeable/
+contracts/=../vendor/privacy-pools-core/packages/contracts/src/contracts/
+interfaces/=../vendor/privacy-pools-core/packages/contracts/src/interfaces/
+poseidon-solidity/=../vendor/privacy-pools-core/node_modules/poseidon-solidity/
+@openzeppelin/contracts/=../vendor/privacy-pools-core/packages/contracts/node_modules/@openzeppelin/contracts/
+@openzeppelin/contracts-upgradeable/=../vendor/privacy-pools-core/packages/contracts/node_modules/@openzeppelin/contracts-upgradeable/

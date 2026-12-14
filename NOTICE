@@ -1,0 +1,29 @@
+privacy-pools-migration-kit
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository contains code written for this kit. It builds on, fetches or calls the following works, which keep
+their own licences and are fetched or called at setup and build time:
+
+- privacy-pools-core, by 0xbow and Wonderland (https://github.com/0xbow-io/privacy-pools-core), Apache-2.0.
+  Fetched at commit df4bf730214bf9d0c717a9258f7a74861758c269 by scripts/fetch-ppc.sh. The kit's contracts and
+  scripts import its Entrypoint, PrivacyPool, State, ProofLib and interfaces at build time. Its generated
+  WithdrawalVerifier.sol and CommitmentVerifier.sol (snarkjs output) carry GPL-3.0 headers, and its circuits include
+  circomlib (GPL-3.0); they are compiled from the fetched tree and deployed by contracts/script/KitFlow.sol for
+  local tests and the demo only.
+- noir-lang/poseidon v0.4.0 (https://github.com/noir-lang/poseidon), Apache-2.0, fetched by nargo as a dependency
+  of circuits/migrate.
+- zk-kit LeanIMT, by Privacy and Scaling Explorations (https://github.com/privacy-scaling-explorations/zk-kit and
+  zk-kit.solidity), MIT: @zk-kit/lean-imt 2.2.2 (JavaScript) and @zk-kit/lean-imt.sol 2.0.0 (Solidity, via the
+  fetched tree).
+- poseidon-solidity 0.0.5, by Chance Hudson (https://github.com/vimwitch/poseidon-solidity), MIT, via the fetched
+  tree.
+- poseidon-lite 0.3.0 (https://github.com/vimwitch/poseidon-lite), MIT.
+- viem 2.22.14 (https://github.com/wevm/viem), MIT.
+- OpenZeppelin Contracts 5.1.0 and Contracts Upgradeable 5.0.2, MIT, via the fetched tree.
+- forge-std 1.9.6, Apache-2.0 OR MIT, via the fetched tree.
+- barretenberg bb 5.3.0, by Aztec (https://github.com/AztecProtocol/aztec-packages), Apache-2.0: generates the
+  UltraHonk verifiers into contracts/src/generated/ at build time (ignored by git).
+- snarkjs 0.7.5, by iden3 (https://github.com/iden3/snarkjs), GPL-3.0: run as an external program from the
+  fetched tree to produce v1 Groth16 proofs; this repository holds only the command line that calls it.
+- npm packages installed into js/node_modules from js/package-lock.json: the direct ones above plus their
+  transitive dependencies, all MIT except ieee754 (BSD-3-Clause). None of them is stored in this repository.

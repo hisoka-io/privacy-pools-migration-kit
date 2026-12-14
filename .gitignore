@@ -1,0 +1,13 @@
+no-commit/
+CLAUDE.*
+.claude/
+AGENTS.md
+.env*
+target*/
+node_modules/
+out*/
+cache*/
+runs/
+vendor/
+broadcast/
+contracts/src/generated/
